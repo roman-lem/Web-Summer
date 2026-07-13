@@ -23,3 +23,32 @@ body {
 #cake {
     color: aquamarine;
 }
+
+.icon {
+    scale: 0.5;
+}
+
+td {
+    border: 1px solid black;
+}
+
+.first-col {
+    font-weight: 900; 
+    background-color: #fff;
+}
+
+.second-col {
+    background-color: yellow;
+}
+
+.first-row {
+    color: red;
+}
+
+.block {
+    display: block;
+}
+
+.cake {
+    display: inline;
+}

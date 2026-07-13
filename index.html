@@ -1,77 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <div> <!--  Header -->
-        <div> <!-- Upper-->
-            <div>Логотип</div>
-            <div>Поиск</div>
-            <div>Телефон</div>
-        </div>
-        <div> <!-- Lower-->
-            <div>Адрес</div>
-            <div>Меню</div>
-            <div>Корзина</div>
-        </div>
-    </div>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="./common.css" />
+		<link rel="stylesheet" href="./style.css" />
+	</head>
+	<body>
+		<!--  Header -->
+		<header>
+			<div>
+				<!-- Upper-->
+				<div>Логотип</div>
+				<div>Поиск</div>
+				<div>Телефон</div>
+			</div>
+			<div>
+				<!-- Lower-->
+				<div>Адрес</div>
+				<div>Меню</div>
+				<div>Корзина</div>
+				<a href="https://tumen.biskvitdvor.ru/" class="block">
+					<img
+						src="https://dummyimage.com/200x200/000/fff"
+						alt="link"
+					/>
+				</a>
 
-    <div> <!--Main-->
-        <div>
-            Галерея
-        </div>
-        <div>
-            Категории
-            <div>
-                <p>
-                    Торт 1
-                </p>
-            </div>
-            <div>
-                <p id="cake">
-                    Торт 2
-                </p>
-            </div>
-            <div>
-                <p>
-                    Торт 3
-                </p>
-            </div>
-            <div>
-                <p>
-                    Торт 4
-                </p>
-            </div>
-        </div>
-        <div>
-            Товары
-        </div>
-        <div>
-            Новости
-        </div>
-        <div id="Y">
-            Факты
-        </div>
-    </div>
+				<a href="#news" class="block">Ссылка на новости</a>
 
-    <div> <!--Footer-->
-        <div class="foot">
-            <div>Логотип</div>
-            <div>Адрес 1</div>
-            <div>Адрес 2</div>
-        </div>
-        <div>
-            <div>Телефон</div>
-            <div>Меню</div>
-        </div>
-        <div>
-            <div>Политика</div>
-            <div>Соцсети</div>
-        </div>
-    </div>
-</body>
+				<a href="./otherPage.html" class="block">Ссылка на другую страницу</a>
+			</div>
+			<nav>
+				<ul>
+					<li><a href="">Страница 1</a></li>
+					<li><a href="">Страница 2</a></li>
+					<li><a href="">Страница 3</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<!--Main-->
+			<div>Галерея</div>
+			<div>
+                <div>
+                    Категории
+                </div>
+				<div class="cake">
+					Торт 1
+				</div>
+				<div class="cake">
+					Торт 2
+				</div>
+				<div class="cake">
+					Торт 3
+				</div>
+				<div class="cake">
+					Торт 4
+				</div>
+			</div>
+			<div>
+				<div>Товары</div>
+				<img
+					src="https://dummyimage.com/300x500/000/fff"
+					alt="Placeholder"
+				/>
+				<img src="./images/person.png" alt="Person" class="icon" />
+				<img src="./images/persn.png" alt="Nothing" />
+			</div>
+			<div id="news">Новости</div>
+			<div id="Y">Факты</div>
+
+			<div>
+				<span style="font-style: italic">Далеко-далеко</span> за
+				словесными горами в стране гласных и согласных живут рыбные
+				тексты. Дорогу залетают мир букв буквоград которой! Эта рыбного
+				щеке по всей на берегу! Моей предложения безопасную буквенных,
+				языком коварный он lorem знаках деревни. Запятой знаках
+				обеспечивает однажды правилами себя страну. Точках власти моей,
+				пустился за ты курсивных скатился парадигматическая взгляд
+				рекламных! Большого, имени наш по всей дал снова букв собрал
+				буквенных? Гор буквенных родного бросил великий. Семантика до
+				журчит дал себя сбить залетают знаках меня лучше. Снова жаренные
+				злых свой домах, одна языкового предложения необходимыми рыбного
+				своего лучше первую что которой знаках наш имени текстов большой
+				пор своих составитель, раз он рукописи имеет!
+			</div>
+
+			<div>
+				<ul>
+					<li>1 пункт</li>
+					<li>2 пункт</li>
+					<li>3 пункт</li>
+					<li>4 пункт</li>
+				</ul>
+
+				<ol>
+					<li>1 пункт</li>
+					<li>2 пункт</li>
+					<li>3 пункт</li>
+					<li>4 пункт</li>
+				</ol>
+			</div>
+
+			<!-- Tables -->
+			<div>
+				<table>
+					<colgroup>
+						<col class="first-col" />
+						<col class="second-col" />
+					</colgroup>
+					<tr>
+						<th>Должность</th>
+						<th>Имя</th>
+						<th>Телефон</th>
+						<th>Почта</th>
+					</tr>
+					<tr class="first-row">
+						<td>Генеральный директор</td>
+						<td>Шарий Александр Владимирович</td>
+						<td>+7 (3452) 662-860</td>
+						<td>shariy_adm@biskvit-dvor.ru</td>
+					</tr>
+					<tr>
+						<td>Отдел продаж</td>
+						<td></td>
+						<td></td>
+						<td>ip_shariy@mail.ru</td>
+					</tr>
+				</table>
+			</div>
+		</main>
+
+		<footer>
+			<!--Footer-->
+			<div class="foot">
+				<div>Логотип</div>
+				<div>Адрес 1</div>
+				<div>Адрес 2</div>
+			</div>
+			<div>
+				<div>Телефон</div>
+				<div>Меню</div>
+			</div>
+			<div>
+				<div>Политика</div>
+				<div>Соцсети</div>
+			</div>
+		</footer>
+	</body>
 </html>
