@@ -3,151 +3,310 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Document</title>
-		<link rel="stylesheet" href="./common.css" />
+		<title>Bakery</title>
+		<link rel="stylesheet" href="./reset.css" />
 		<link rel="stylesheet" href="./style.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
 	</head>
 	<body>
-		<!--  Header -->
 		<header>
-			<div>
-				<!-- Upper-->
-				<div>Логотип</div>
-				<div>Поиск</div>
-				<div>Телефон</div>
-			</div>
-			<div>
-				<!-- Lower-->
-				<div>Адрес</div>
-				<div>Меню</div>
-				<div>Корзина</div>
-				<a href="https://tumen.biskvitdvor.ru/" class="block">
-					<img
-						src="https://dummyimage.com/200x200/000/fff"
-						alt="link"
-					/>
-				</a>
+			<div class="container">
+				<div class="header-wrapper">
+					<h1 class="logo">L'Artisan Bakery</h1>
 
-				<a href="#news" class="block">Ссылка на новости</a>
+					<nav class="header-nav">
+						<ul class="nav">
+							<li>Breads</li>
+							<li>Pastries</li>
+							<li>Our Story</li>
+							<li>Contact</li>
+						</ul>
+					</nav>
 
-				<a href="./otherPage.html" class="block">Ссылка на другую страницу</a>
+					<div class="button"><p>Order Now</p></div>
+				</div>
 			</div>
-			<nav>
-				<ul>
-					<li><a href="">Страница 1</a></li>
-					<li><a href="">Страница 2</a></li>
-					<li><a href="">Страница 3</a></li>
-				</ul>
-			</nav>
 		</header>
-
 		<main>
-			<!--Main-->
-			<div>Галерея</div>
-			<div>
-                <div>
-                    Категории
-                </div>
-				<div class="cake">
-					Торт 1
-				</div>
-				<div class="cake">
-					Торт 2
-				</div>
-				<div class="cake">
-					Торт 3
-				</div>
-				<div class="cake">
-					Торт 4
-				</div>
-			</div>
-			<div>
-				<div>Товары</div>
-				<img
-					src="https://dummyimage.com/300x500/000/fff"
-					alt="Placeholder"
-				/>
-				<img src="./images/person.png" alt="Person" class="icon" />
-				<img src="./images/persn.png" alt="Nothing" />
-			</div>
-			<div id="news">Новости</div>
-			<div id="Y">Факты</div>
+			<div class="container">
+				<section class="hero">
+					<h2>The Heart of Handmade Baking</h2>
+					<p>
+						Experience the aroma of tradition in every bite. Freshly
+						baked with local ingredients, every single day.
+					</p>
+					<a href="#menu" class="button">Explore Our Menu</a>
+					<div class="white"></div>
+				</section>
 
-			<div>
-				<span style="font-style: italic">Далеко-далеко</span> за
-				словесными горами в стране гласных и согласных живут рыбные
-				тексты. Дорогу залетают мир букв буквоград которой! Эта рыбного
-				щеке по всей на берегу! Моей предложения безопасную буквенных,
-				языком коварный он lorem знаках деревни. Запятой знаках
-				обеспечивает однажды правилами себя страну. Точках власти моей,
-				пустился за ты курсивных скатился парадигматическая взгляд
-				рекламных! Большого, имени наш по всей дал снова букв собрал
-				буквенных? Гор буквенных родного бросил великий. Семантика до
-				журчит дал себя сбить залетают знаках меня лучше. Снова жаренные
-				злых свой домах, одна языкового предложения необходимыми рыбного
-				своего лучше первую что которой знаках наш имени текстов большой
-				пор своих составитель, раз он рукописи имеет!
-			</div>
+				<section class="props">
+					<div class="props-wrapper">
+						<div class="card">
+							<div class="icon">
+								<img src="" alt="" />
+							</div>
+							<h3>Natural Ingredients</h3>
+							<p>
+								Sourced locally, crafted simply. We believe the
+								best flavor comes from uncompromised quality.
+							</p>
+						</div>
+						<div class="card">
+							<div class="icon">
+								<img src="" alt="" />
+							</div>
+							<h3>Traditional Methods</h3>
+							<p>
+								Time-honored techniques, long fermentation, and
+								artisan hands create our signature textures.
+							</p>
+						</div>
+						<div class="card">
+							<div class="icon">
+								<img src="" alt="" />
+							</div>
+							<h3>Baked Daily</h3>
+							<p>
+								From dawn to dusk, our ovens are warm, ensuring
+								every loaf is fresh when you arrive.
+							</p>
+						</div>
+					</div>
+				</section>
 
-			<div>
-				<ul>
-					<li>1 пункт</li>
-					<li>2 пункт</li>
-					<li>3 пункт</li>
-					<li>4 пункт</li>
-				</ul>
+				<section class="process">
+					<div class="process-wrapper">
+						<div class="info">
+							<h3>Our Heritage & Craft</h3>
+							<div class="line"></div>
+							<p>
+								L'Artisan Bakery was born out of a simple
+								desire: to bring the authentic taste of rustic,
+								European-style bread to our local neighborhood.
+								We started with a single sourdough starter,
+								affectionately named 'Gaston', cultivated from
+								wild yeast caught in the spring breeze.
+							</p>
+							<p>
+								Every loaf we bake goes through a meticulous
+								36-hour process. We don't believe in shortcuts.
+								Long fermentation not only develops complex,
+								tangy flavors but also breaks down gluten,
+								making our bread more digestible. When you step
+								into our bakery, you aren't just buying bread;
+								you are sharing in centuries of baking
+								tradition.
+							</p>
+						</div>
+						<div class="img">
+							<img src="" alt="" />
+						</div>
+					</div>
+				</section>
 
-				<ol>
-					<li>1 пункт</li>
-					<li>2 пункт</li>
-					<li>3 пункт</li>
-					<li>4 пункт</li>
-				</ol>
-			</div>
+				<section class="menu" id="menu">
+					<h3>Our Favorites</h3>
+					<div class="line"></div>
+					<div class="menu-wrapper">
+						<div class="position">
+							<div class="pos-img"></div>
+							<h4>Classic Sourdough</h4>
+							<p>
+								Our signature loaf, fermented for 36 hours.
+								Features a deep, caramelized crust and an open,
+								chewy crumb with a…
+							</p>
+							<p class="cost">$8.00</p>
+						</div>
+						<div class="position">
+							<div class="pos-img"></div>
+							<h4>Almond Croissant</h4>
+							<p>
+								Twice-baked and incredibly flaky, generously
+								filled with our house-made almond frangipane and
+								topped with…
+							</p>
+							<p class="cost">$4.50</p>
+						</div>
+						<div class="position">
+							<div class="pos-img"></div>
+							<h4>Daily Special Pastry</h4>
+							<p>
+								A rotating selection inspired by seasonal
+								ingredients. From fresh fruit tarts in summer to
+								rich chocolate babkas in…
+							</p>
+							<p class="cost">$5.50</p>
+						</div>
+					</div>
+				</section>
 
-			<!-- Tables -->
-			<div>
-				<table>
-					<colgroup>
-						<col class="first-col" />
-						<col class="second-col" />
-					</colgroup>
-					<tr>
-						<th>Должность</th>
-						<th>Имя</th>
-						<th>Телефон</th>
-						<th>Почта</th>
-					</tr>
-					<tr class="first-row">
-						<td>Генеральный директор</td>
-						<td>Шарий Александр Владимирович</td>
-						<td>+7 (3452) 662-860</td>
-						<td>shariy_adm@biskvit-dvor.ru</td>
-					</tr>
-					<tr>
-						<td>Отдел продаж</td>
-						<td></td>
-						<td></td>
-						<td>ip_shariy@mail.ru</td>
-					</tr>
-				</table>
+				<section class="revue">
+					<h3></h3>
+					<div class="line"></div>
+					<div class="revue-wrapper">
+						<div class="card">
+							<div class="stars">
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+							</div>
+							<div class="quote">
+								"Hands down the best sourdough in the city. The
+								crust is incredible, and you can really taste
+								the love they put into their baking process."
+							</div>
+							<div class="sign">— SARAH J.</div>
+						</div>
+						<div class="card">
+							<div class="stars">
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+							</div>
+							<div class="quote">
+								"My Saturday morning ritual isn't complete
+								without their almond croissants. They are
+								dangerously good and always sell out fast!"
+							</div>
+							<div class="sign">— MICHAEL T.</div>
+						</div>
+						<div class="card">
+							<div class="stars">
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+								<img
+									src="./images/star.png"
+									alt="star"
+									class="star"
+								/>
+							</div>
+							<div class="quote">
+								"I appreciate that they use local ingredients.
+								The quality is unmatched. The staff is always so
+								welcoming and ready with a recommendation."
+							</div>
+							<div class="sign">— ELENA R.</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="promise">
+					<p>"Rooted in tradition, our journey began with a simple
+sourdough starter and a passion for the craft. We believe
+in taking our time, honoring the ingredients, and
+sharing the warmth of our ovens with the community.
+Every loaf is a labor of love."</p>
+					<p class="promise">The Baker's Promise</p>
+				</section>
+
+				<section class="faq">
+					<h3>Frequently Asked Questions</h3>
+					<div class="line"></div>
+					<div class="question">Do you offer gluten-free options?</div>
+					<div class="question">Can I place an order for pick-up in advance</div>
+					<div class="question">Do you provide local delivery</div>
+				</section>
 			</div>
 		</main>
-
 		<footer>
-			<!--Footer-->
-			<div class="foot">
-				<div>Логотип</div>
-				<div>Адрес 1</div>
-				<div>Адрес 2</div>
-			</div>
-			<div>
-				<div>Телефон</div>
-				<div>Меню</div>
-			</div>
-			<div>
-				<div>Политика</div>
-				<div>Соцсети</div>
+			<div class="container">
+				<div class="upper">
+					<div class="footer-wrapper">
+						<div class="adress">
+							<p class="logo">L'Artisan Bakery</p>
+							<p>123 Baker Street
+Artisan District, NY 10001</p>
+						</div>
+						<div class="info">
+							<div class="links">
+								<h4>Links</h4>
+								<ul>
+									<li>Instagram</li>
+									<li>Facebook</li>
+								</ul>
+							</div>
+							<div class="hours">
+								<h4>Hours</h4>
+								<ul>
+									<li>Tue - Sat: 7am - 4pm</li>
+									<li>Sunday: 8am - 2pm</li>
+									<li>Monday: Closed</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="lower">
+					<p>© 2024 L'Artisan Bakery. Handcrafted with love.</p>
+				</div>
 			</div>
 		</footer>
 	</body>
