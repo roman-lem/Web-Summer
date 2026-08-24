@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
@@ -12,12 +12,30 @@
 			href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
 			rel="stylesheet"
 		/>
+		<script src="./script.js" defer></script>
 	</head>
-	<body>
+	<body class="dark">
+		<div class="overlay hidden">
+			<div class="form-container">
+				<form action="" id="form">
+					<div class="name">
+						<input type="text" placeholder="Имя" class="name" id="form-name">
+						<input type="text" placeholder="Фамилия" class="name" id="form-lastname">
+					</div>
+					<input type="tel" placeholder="Телефон" id="form-tel">
+					<input type="email" placeholder="Email" id="form-email">
+					<div class="check">
+						Согласиться с политикой конфиденциальности
+						<input type="checkbox" class="checkbox" id="form-check">
+					</div>
+					<button type="submit" id="submit">Отправить</button>
+				</form>
+			</div>
+		</div>
 		<header>
 			<div class="container">
 				<div class="header-wrapper">
-					<h1 class="logo">L'Artisan Bakery</h1>
+					<h1 class="logo header">L'Artisan Bakery</h1>
 
 					<nav class="header-nav">
 						<ul class="nav">
@@ -35,12 +53,13 @@
 		<main>
 			<div class="container">
 				<section class="hero">
-					<h2>The Heart of Handmade Baking</h2>
+					<h2 id="header-that-i-need">The Heart of Handmade Baking</h2>
 					<p>
 						Experience the aroma of tradition in every bite. Freshly
 						baked with local ingredients, every single day.
 					</p>
 					<a href="#menu" class="button">Explore Our Menu</a>
+					<button class="button">Button</button>
 					<div class="white"></div>
 				</section>
 
